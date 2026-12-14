@@ -1,0 +1,13 @@
+{
+  "name": "Nexo — tu espacio creativo",
+  "short_name": "Nexo",
+  "description": "Tu espacio creativo para ideas, escritura y proyectos.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "icons": [
+    { "src": "./nexo-logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
